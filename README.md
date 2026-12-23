@@ -1,6 +1,8 @@
 # Healing Horizon
 
-A self-contained, responsive static website. It has no build step, runtime package dependencies, backend, or externally hosted images, fonts, or scripts.
+Healing Horizon is an information website for people exploring online counseling and mental health support, including relationship, family, parenting, and workplace concerns.
+
+This is a self-contained, responsive static site. It has no build step, runtime package dependencies, backend, or externally hosted images, fonts, or scripts.
 
 ## Run locally
 
